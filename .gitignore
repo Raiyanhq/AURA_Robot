@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Empty scratch folder
+.dist/
+
+# Screen firmware build output (about 50 MB, rebuilt by scripts/build_display.sh;
+# the original firmware backup in firmware/backup/ is kept)
+firmware/build/
+firmware/aura_display/build/

@@ -1,0 +1,7 @@
+{
+  "P001": {"name": "Alex", "stops": "A"},
+  "P002": {"name": "Sam", "stops": "A+B"},
+  "P003": {"name": "Jordan", "stops": "B"},
+  "P004": {"name": "Raiyan", "stops": "A+B"},
+  "P005": {"name": "Adnan", "stops": "B+A"}
+}

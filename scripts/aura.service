@@ -1,0 +1,15 @@
+[Unit]
+Description=AURA robot service
+
+[Service]
+WorkingDirectory=%h/aura_robot
+Environment=PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+ExecStart=%h/pawvigate-env/bin/python -m aura.service
+ExecStopPost=%h/pawvigate-env/bin/python -m aura.halt
+Restart=always
+RestartSec=3
+StandardOutput=append:%h/aura.log
+StandardError=append:%h/aura.log
+
+[Install]
+WantedBy=default.target
